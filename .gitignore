@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+
+# Storage (user uploaded images)
+public/storage/
+
+# Claude
+.claude/
